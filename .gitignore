@@ -2,3 +2,7 @@ bin/
 obj/
 lib/
 *.bak*
+
+# 本地凭据（绝不入库）
+.gh-token
+*.token
