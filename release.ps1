@@ -9,7 +9,7 @@
 # token 只用于本次请求，不落盘。
 
 $ErrorActionPreference = "Stop"
-$Owner = "ukbb1"
+$Owner = "starway-ukbb1"
 $Root  = $PSScriptRoot
 
 $Token = $env:GH_TOKEN

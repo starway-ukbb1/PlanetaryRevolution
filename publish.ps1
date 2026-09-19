@@ -11,7 +11,7 @@
 #   token 只用于本次 push 的临时 URL，**不写入 .git/config**；除创建仓库外不改任何远端内容。
 
 $ErrorActionPreference = "Stop"
-$Owner = "ukbb1"
+$Owner = "starway-ukbb1"
 
 # ── 取 token ──────────────────────────────────────────────
 $Token = $env:GH_TOKEN
