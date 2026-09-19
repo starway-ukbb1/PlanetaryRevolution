@@ -6,3 +6,7 @@ lib/
 # 本地凭据（绝不入库）
 .gh-token
 *.token
+
+# 发布产物暂存（zip 由 publish/release 脚本生成，可作为 Release 附件重建）
+dist/
+.stage/
