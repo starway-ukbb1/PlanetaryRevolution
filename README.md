@@ -13,8 +13,8 @@
 |---|---|---|
 | [**MultiWeatherEngine**](https://github.com/starway-ukbb1/MultiWeatherEngine) 多天气系统引擎 | 17 类天气系统（台风 / 超级单体 / 飑线 / MCS / 沙尘暴 / 温带气旋 / 冬季风暴 / 冰暴 / 浓雾 / 大气河 / 尘卷风 / 火焰风暴 / 德雷科 / 极地涡旋 …）自然生成、演化、移动、合并与类型转变；真实风场 + 降雨 / 降雪 / 冻雨 + 龙卷 + 下击暴流 + 天气音效。含理论风暴**超级飓风 Hypercane**（峰值锚定 970 km/h） | v2.3.0 |
 | [**OceanWaves**](https://github.com/starway-ukbb1/OceanWaves) 海洋波浪 | 接管原生水面几何，做**真实波形**的海浪：常规浪 / 局部风暴隆起 / 逐点风驱浪；波速走深水重力波色散关系（`c = gT/2π ≈ 1.56·T`）。可与 MultiWeatherEngine **双向联动** —— 风暴自动造浪、海浪把海况回传给气象 | v0.9.0 |
-| [**SFSCave**](https://github.com/starway-ukbb1/SFSCave) 地下洞穴 | 就地雕出**可进入的地下洞穴**：视觉网格与物理碰撞体同步挖空，能走进去、能撞到壁。不改写游戏的高度场（洞穴是独立碰撞层） | v0.2.0 |
-| [**SFSTriangleOrbit**](https://github.com/starway-ukbb1/SFSTriangleOrbit) 三角形混沌轨道 | 让指定星球沿**三角形（非开普勒）轨道**运行，外加停驻 / 单向前进 / 跟随鼠标 / 手画环 / 三体等模式 —— 把"轨道"从一道圆锥曲线变成可编辑的几何 | v0.2.0 |
+| [**SFSCave**](https://github.com/starway-ukbb1/SFSCave) 地下洞穴 | 就地雕出**可进入的地下洞穴**：视觉网格与物理碰撞体同步挖空，能走进去、能撞到壁；同时支持地形调节，航天建筑与火箭发射点自动跟随调节后的地形 | v2.0.0 |
+| [**SFSMovableBody**](https://github.com/starway-ukbb1/SFSMovableBody) 可动天体 | 让指定天体被火箭推动，按**动量守恒**改变其轨道速度并重建开普勒轨道 —— 地图轨迹、引力环境与后续演化都跟着真实改变 | v1.0.0 |
 
 **推荐组合**：`MultiWeatherEngine` + `OceanWaves`。前者产生风暴，后者把风暴变成真浪 —— 两个模组会在运行期自动握手，
 不需要任何额外配置（一方缺席时另一方的行为与单独安装时完全一致）。
@@ -34,8 +34,8 @@ Spaceflight Simulator Game/
    │  └─ OceanWaves.dll              （+ config.txt）
    ├─ SFSCave/
    │  └─ SFSCave.dll
-   └─ SFSTriangleOrbit/
-      └─ SFSTriangleOrbit.dll
+   └─ SFSMovableBody/
+      └─ SFSMovableBody.dll
 ```
 
 2. 各模组需要 `UITools` 之类的公共依赖时，README 里会写明（MultiWeatherEngine 依赖 [UITools](https://github.com/starway-ukbb1) 注册设置页，缺失时仅该页不可用，不影响功能）。
